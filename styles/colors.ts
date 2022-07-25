@@ -1,4 +1,9 @@
 const palette = {
+  text: {
+    primary: '#162D45',
+    secondary: '#162D45',
+    disabled: '#ddd',
+  },
   primary: {
     dark: '#0E7361',
     main: '#008C73',
@@ -38,9 +43,13 @@ const palette = {
     background: '#FFF4E3',
   },
   background: {
+    default: '#F6F7F8',
     main: '#F6F7F8',
     paper: '#FFFFFF',
     light: '#F1FAF8',
+  },
+  logo: {
+    main: '#000000',
   },
 }
 
